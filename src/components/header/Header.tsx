@@ -47,7 +47,7 @@ function header() {
                     id='buscar'
                     placeholder='Buscar douçuras'
                     value={busca}
-                    onChange={evento => setBusca=(evento.target.value)} />
+                    onChange={evento => setBusca(evento.target.value)} />
                   
                 </form>
 
